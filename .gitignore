@@ -1,0 +1,52 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Logs, data, and temporary files
+*.log
+*.csv
+*.json
+*.sqlite3
+.DS_Store
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE & editor folders
+.vscode/
+.idea/
+*.swp
+
+# Model artifacts / large files
+*.h5
+*.pkl
+*.pt
+*.onnx
+models/
+checkpoints/
+output/
+results/
+
+# Node / Web (in case IoT dashboard uses JS)
+node_modules/
+npm-debug.log
+yarn-error.log
